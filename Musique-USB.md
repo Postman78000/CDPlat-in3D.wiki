@@ -16,7 +16,9 @@ PCM.
 Le carrousel s'affiche en 3D quand l'appareil le permet.
 
 **Pochettes en ligne** : elles sont cherchées sur MusicBrainz et Cover Art Archive, qui demandent une
-adresse e-mail de contact. Sans adresse, seules les pochettes présentes sur la clé sont utilisées.
+adresse e-mail de contact. Quand elle manque, l'application la demande sur l'écran, avec un clavier
+à l'écran, à chaque lancement : touchez **FERMER** pour la saisir plus tard. Sans adresse, seules les
+pochettes présentes sur la clé sont utilisées.
 
 | Clavier | Action |
 |---|---|
