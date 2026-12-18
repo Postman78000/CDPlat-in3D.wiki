@@ -4,7 +4,7 @@
 
 La touche **EQ** ouvre un égaliseur à 31 bandes pour la source en cours.
 
-<img src="images/egaliseur.png" alt="Égaliseur">
+<img src="images/windows-egaliseur.png" alt="Égaliseur à 31 bandes (fenêtre sous Windows)">
 
 - **PLAT** remet toutes les bandes à zéro ; **ACTIF** met l'égaliseur en ou hors service.
 - **STYLES** propose des réglages tout prêts (rock, pop, jazz, classique…).

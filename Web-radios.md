@@ -1,6 +1,6 @@
 # Web radios
 
-<img src="images/champagne-radio.png" alt="Tuner de web radios">
+<img src="images/windows-radio.png" alt="Tuner de web radios (fenêtre de cdplayer.exe sous Windows, annuaire hors ligne)">
 
 L'annuaire est celui de [Radio Browser](https://www.radio-browser.info), un service communautaire.
 
