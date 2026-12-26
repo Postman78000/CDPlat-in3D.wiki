@@ -8,5 +8,6 @@
 - [Musique sur clé USB](Musique-USB)
 - [Les dix styles](Styles)
 - [Égaliseur et réglages](Egaliseur-et-reglages)
+- [Correction acoustique (en préparation)](Correction-acoustique)
 - [Dépannage](Depannage)
 - [Compiler et contribuer](Compiler-et-contribuer)
